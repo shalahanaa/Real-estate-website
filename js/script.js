@@ -1,8 +1,8 @@
 
 let slideIndex = 0;
-//  Pjesa e fotove qe ndrrohen
-const slides = document.querySelectorAll(".slide");
-const dots = document.querySelectorAll(".dot");
+
+let slides = document.querySelectorAll(".slide");
+let dots = document.querySelectorAll(".dot");
 
 function showSlide(index) {
 
@@ -14,13 +14,10 @@ function showSlide(index) {
         slideIndex = index;
     }
 
-    slides.forEach(slide => {
-        slide.classList.remove("active");
-    });
-
-    dots.forEach(dot => {
-        dot.classList.remove("active");
-    });
+    for (let i = 0; i < slides.length; i++) {
+        slides[i].classList.remove("active");
+        dots[i].classList.remove("active");
+    }
 
     slides[slideIndex].classList.add("active");
     dots[slideIndex].classList.add("active");
