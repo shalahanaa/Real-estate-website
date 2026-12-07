@@ -467,3 +467,34 @@ footer .copyright {
         padding: 50px 6%;
     }
 }
+/* PROPERTY DETAILS INFORMATION */
+
+.property-details-info {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 35px;
+    background-color: white;
+}
+
+.property-details-info h2 {
+    margin-bottom: 15px;
+    font-size: 26px;
+}
+
+.property-details-info p {
+    color: #666;
+    line-height: 1.8;
+}
+
+.property-details-info ul {
+    margin-top: 15px;
+    padding-left: 25px;
+    line-height: 2;
+}
+
+@media (max-width: 768px) {
+    .property-details-info {
+        margin: 35px 15px;
+        padding: 25px;
+    }
+}
