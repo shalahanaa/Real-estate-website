@@ -498,3 +498,44 @@ footer .copyright {
         padding: 25px;
     }
 }
+/* PROPERTIES PAGE */
+
+.properties-section {
+    padding: 70px 8%;
+}
+
+.properties-note {
+    text-align: center;
+    margin: 30px auto;
+    max-width: 800px;
+    line-height: 1.8;
+}
+
+.properties-note h2 {
+    margin-bottom: 15px;
+}
+
+.properties-note a {
+    color: #b08d57;
+    font-weight: 600;
+}
+
+.section {
+    padding: 70px 8%;
+    background-color: #f1ede5;
+}
+
+.section > h2 {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.property-availability {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.property-availability p {
+    color: #777;
+    margin-top: 15px;
+}
