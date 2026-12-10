@@ -30,3 +30,6 @@ function changeSlide(direction) {
 function currentSlide(index) {
     showSlide(index);
 }
+setInterval(function() {
+    changeSlide(1);
+}, 5000);
