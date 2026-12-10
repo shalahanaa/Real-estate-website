@@ -573,3 +573,15 @@ footer .copyright {
     border: 1px solid #ddd;
     font-family: inherit;
 }
+.login-section button {
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+@media (max-width: 480px) {
+    .login-section {
+        margin: 35px 15px;
+        padding: 25px;
+    }
+}
