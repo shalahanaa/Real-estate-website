@@ -551,3 +551,15 @@ footer .copyright {
     text-align: center;
     margin-bottom: 10px;
 }
+
+.login-section p {
+    text-align: center;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.login-section form {
+    display: flex;
+    flex-direction: column;
+}
+
