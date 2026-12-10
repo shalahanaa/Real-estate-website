@@ -562,4 +562,14 @@ footer .copyright {
     display: flex;
     flex-direction: column;
 }
+.login-section label {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
 
+.login-section input {
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    font-family: inherit;
+}
