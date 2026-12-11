@@ -6,6 +6,10 @@ let dots = document.querySelectorAll(".dot");
 
 function showSlide(index) {
 
+    if (slides.length === 0 || dots.length === 0) {
+        return;
+    }
+
     if (index >= slides.length) {
         slideIndex = 0;
     } else if (index < 0) {
@@ -30,6 +34,11 @@ function changeSlide(direction) {
 function currentSlide(index) {
     showSlide(index);
 }
-setInterval(function() {
-    changeSlide(1);
-}, 5000);
+
+if (slides.length > 0 && dots.length > 0) {
+    showSlide(0);
+
+    setInterval(function() {
+        changeSlide(1);
+    }, 5000);
+}
