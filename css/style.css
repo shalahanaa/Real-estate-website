@@ -9,6 +9,7 @@ body {
     font-family: 'Poppins', sans-serif;
     background-color: #faf8f4;
     color: #252525;
+    margin: 0;
 }
 
 a {
@@ -24,18 +25,22 @@ header {
 }
 
 .navbar {
+    width: 100%;
     max-width: 1300px;
-    margin: auto;
+    margin: 0 auto;
     padding: 20px 5%;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    box-sizing: border-box;
 }
 
 .logo {
     font-size: 24px;
     font-weight: 700;
     letter-spacing: 2px;
+    text-decoration: none;
+    white-space: nowrap;
 }
 
 .logo span {
@@ -47,10 +52,14 @@ header {
     align-items: center;
     gap: 20px;
     list-style: none;
+    margin: 0;
+    padding: 0;
 }
 
 .nav-links a {
     font-size: 13px;
+    text-decoration: none;
+    white-space: nowrap;
 }
 
 .nav-links a:hover,
@@ -93,11 +102,24 @@ header {
 .slide {
     display: none;
     height: 100%;
-    position: relative;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
 }
 
 .slide.active {
     display: block;
+    animation: slideIn 0.6s ease-in-out;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+    }
+    to {
+        transform: translateX(0);
+    }
 }
 
 .slide img {
